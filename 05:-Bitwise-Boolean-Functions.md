@@ -1,3 +1,5 @@
+## Still not implemented
+
 | Function | Description |
 | -- |  -- |
 | `_and` | Logical AND |
