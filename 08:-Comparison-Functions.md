@@ -2,10 +2,10 @@
 
 Function | Description
 -- | --
-GT | Greater than
-GE | Greater than or equal to
-EQ | Equal
-LE | Less than or equal to
-LT | Less than
-NE | Not equal to
+`gt` | Greater than
+`ge` | Greater than or equal to
+`eq` | Equal
+`le` | Less than or equal to
+`lt` | Less than
+`ne` | Not equal to
 
