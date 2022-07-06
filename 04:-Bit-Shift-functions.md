@@ -1,8 +1,8 @@
 ## Still not implemented
 
-| Function | Explanation |
-| -- | -- |
-| `shl` | Shifts an integer value to the left. |
-| `shr` | Shifts an integer value to the right. |
-| `rol` | Rotates an integer value to the left. |
-| `ror` | Rotates an integer value to the right. |
+| Function | Parameter Type | Explanation |
+| -- | -- | -- |
+| `shl` | (ANY_INTEGRAL, ANY_NUM) |Shifts an integer value to the left. |
+| `shr` | (ANY_INTEGRAL, ANY_NUM) |Shifts an integer value to the right. |
+| `rol` | (ANY_INTEGRAL, ANY_NUM) |Rotates an integer value to the left. |
+| `ror` | (ANY_INTEGRAL, ANY_NUM) |Rotates an integer value to the right. |
