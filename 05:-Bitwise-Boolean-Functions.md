@@ -1,9 +1,9 @@
 ## Still not implemented
 
-| Function | Description |
-| -- |  -- |
-| `and` | Logical AND |
-| `or` | Logical OR |
-| `xor` | Logical XOR |
-| `not` | Logical NOT |
+| Function | Parameter Type | Description |
+| -- |--  | -- |
+| `and` | ANY_BIT, ANY_INT | Logical AND |
+| `or` | ANY_BIT, ANY_INT | Logical OR |
+| `xor` | ANY_BIT, ANY_INT | Logical XOR |
+| `not` | ANY_BIT, ANY_INT | Logical NOT |
 
